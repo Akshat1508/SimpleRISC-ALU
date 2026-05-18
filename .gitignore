@@ -1,0 +1,19 @@
+# Simulation outputs
+*.vvp
+*.vcd
+sim.vvp
+wave.vcd
+
+# Synthesis outputs
+*.log
+*.rpt
+*.dcp
+*.bit
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor temp files
+*.swp
+*~
